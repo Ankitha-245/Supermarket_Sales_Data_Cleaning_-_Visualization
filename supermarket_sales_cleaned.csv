@@ -1,0 +1,301 @@
+Invoice_ID,Date,Branch,City,Customer_Type,Gender,Product_Line,Product,Unit_Price,Quantity,Tax_5pct,Total,Payment,Rating,Month,Day,Month_Number
+INV0184,18-01-2026,B,Mangaluru,Normal,Female,Fashion accessories,Wallet,450,10,225,4725,Ewallet,7.4,January,Sunday,1
+INV0061,21-01-2026,C,Mysuru,Normal,Male,Food and beverages,Skipping Rope,180,8,72,1512,Credit card,8.8,January,Wednesday,1
+INV0125,23-03-2026,A,Bengaluru,Member,Male,Electronic accessories,Earphones,900,4,180,3780,Credit card,8.8,March,Monday,3
+INV0094,07-02-2026,B,Mangaluru,Member,Female,Health and beauty,Soap,80,8,32,672,Credit card,8.5,February,Saturday,2
+INV0064,23-02-2026,C,Mysuru,Normal,Male,Fashion accessories,Wallet,450,2,45,945,Ewallet,7.3,February,Monday,2
+INV0010,30-01-2026,A,Bengaluru,Member,Male,Health and beauty,Toothpaste,120,1,6,126,Credit card,6.3,January,Friday,1
+INV0148,21-02-2026,A,Bengaluru,Normal,Female,Sports and travel,Water Bottle,300,8,120,2520,Credit card,7.1,February,Saturday,2
+INV0159,06-01-2026,C,Mysuru,Member,Male,Sports and travel,Skipping Rope,180,5,45,945,Ewallet,5.3,January,Tuesday,1
+INV0169,22-03-2026,B,Mangaluru,Normal,Male,Food and beverages,Juice,55,8,22,462,Ewallet,5.3,March,Sunday,3
+INV0034,27-01-2026,C,Mysuru,Normal,Female,Electronic accessories,Earphones,900,5,225,4725,Credit card,7,January,Tuesday,1
+INV0006,07-02-2026,A,Bengaluru,Normal,Female,Sports and travel,Football,600,9,270,5670,Ewallet,5.3,February,Saturday,2
+INV0145,26-02-2026,B,Mangaluru,Member,Female,Health and beauty,Shampoo,280,8,112,2352,Credit card,8,February,Thursday,2
+INV0046,09-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Scarf,250,6,75,1575,Cash,8.3,February,Monday,2
+INV0180,05-01-2026,A,Bengaluru,Normal,Female,Electronic accessories,Keyboard,1100,9,495,10395,Ewallet,6.9,January,Monday,1
+INV0115,25-03-2026,B,Mangaluru,Member,Male,Home and lifestyle,Mug,120,7,42,882,Ewallet,9.3,March,Wednesday,3
+INV0047,05-02-2026,B,Mangaluru,Normal,Male,Home and lifestyle,Lamp,650,2,65,1365,Ewallet,9.9,February,Thursday,2
+INV0246,27-03-2026,C,Mysuru,Member,Female,Fashion accessories,Wallet,450,1,22.5,472.5,Cash,5.5,March,Friday,3
+INV0300,12-03-2026,B,Mangaluru,Normal,Male,Sports and travel,Yoga Mat,750,6,225,4725,Cash,8.4,March,Thursday,3
+INV0214,10-01-2026,C,Mysuru,Member,Male,Sports and travel,Backpack,1200,10,600,12600,Ewallet,5.4,January,Saturday,1
+INV0196,06-01-2026,A,Bengaluru,Normal,Male,Electronic accessories,Earphones,900,3,135,2835,Ewallet,5.9,January,Tuesday,1
+INV0155,09-03-2026,A,Bengaluru,Member,Male,Fashion accessories,Handbag,850,2,85,1785,Credit card,7.3,March,Monday,3
+INV0274,20-01-2026,C,Mysuru,Normal,Male,Home and lifestyle,Bedsheet,300,7,105,2205,Cash,8.8,January,Tuesday,1
+INV0251,16-02-2026,C,Mysuru,Normal,Female,Food and beverages,Biscuits,30,5,7.5,157.5,Ewallet,7.3,February,Monday,2
+INV0026,21-02-2026,A,Bengaluru,Normal,Female,Health and beauty,Shampoo,280,1,14,294,Cash,6,February,Saturday,2
+INV0149,29-03-2026,C,Mysuru,Normal,Female,Home and lifestyle,Lamp,650,3,97.5,2047.5,Cash,9.2,March,Sunday,3
+INV0164,25-02-2026,C,Mysuru,Member,Female,Sports and travel,Water Bottle,300,2,30,630,Credit card,7.9,February,Wednesday,2
+INV0004,05-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Scarf,250,6,75,1575,Credit card,5.5,February,Thursday,2
+INV0105,22-03-2026,C,Mysuru,Member,Female,Sports and travel,Football,600,1,30,630,Credit card,7.8,March,Sunday,3
+INV0112,18-02-2026,B,Mangaluru,Normal,Female,Food and beverages,Biscuits,30,8,12,252,Credit card,7.55,February,Wednesday,2
+INV0127,07-02-2026,B,Mangaluru,Normal,Male,Health and beauty,Face Wash,220,2,22,462,Cash,7.55,February,Saturday,2
+INV0233,28-02-2026,C,Mysuru,Member,Female,Home and lifestyle,Bedsheet,700,6,210,4410,Credit card,9.7,February,Saturday,2
+INV0289,05-02-2026,B,Mangaluru,Normal,Female,Food and beverages,Milk,45,9,20.25,425.25,Ewallet,9.1,February,Thursday,2
+INV0085,16-01-2026,A,Bengaluru,Member,Female,Health and beauty,Face Wash,220,6,66,1386,Cash,8.7,January,Friday,1
+INV0043,29-03-2026,B,Mangaluru,Member,Female,Food and beverages,Biscuits,30,4,6,126,Credit card,7.55,March,Sunday,3
+INV0018,31-01-2026,B,Mangaluru,Member,Female,Home and lifestyle,Storage Box,350,1,17.5,367.5,Ewallet,7.4,January,Saturday,1
+INV0197,18-01-2026,C,Mysuru,Member,Male,Sports and travel,Backpack,1200,50,3000,63000,Cash,6.5,January,Sunday,1
+INV0078,17-03-2026,C,Mysuru,Normal,Male,Sports and travel,Backpack,1200,7,420,8820,Cash,9.2,March,Tuesday,3
+INV0239,02-03-2026,A,Bengaluru,Member,Female,Sports and travel,Skipping Rope,300,10,150,3150,Ewallet,6,March,Monday,3
+INV0025,15-02-2026,A,Bengaluru,Normal,Male,Food and beverages,Milk,45,7,15.75,330.75,Credit card,9.3,February,Sunday,2
+INV0058,21-02-2026,C,Mysuru,Member,Female,Health and beauty,Moisturizer,350,8,140,2940,Ewallet,8.4,February,Saturday,2
+INV0074,26-01-2026,B,Mangaluru,Member,Female,Electronic accessories,Mouse,650,7,227.5,4777.5,Cash,8.5,January,Monday,1
+INV0079,01-03-2026,A,Bengaluru,Normal,Male,Home and lifestyle,Bedsheet,700,4,140,2940,Cash,7.5,March,Sunday,3
+INV0102,28-02-2026,C,Mysuru,Member,Male,Sports and travel,Skipping Rope,180,1,9,189,Credit card,7.55,February,Saturday,2
+INV0120,16-03-2026,C,Mysuru,Member,Female,Health and beauty,Face Wash,220,8,88,1848,Credit card,8.2,March,Monday,3
+INV0008,27-01-2026,B,Mangaluru,Normal,Female,Fashion accessories,Belt,300,6,90,1890,Ewallet,8.2,January,Tuesday,1
+INV0076,02-01-2026,B,Mangaluru,Normal,Male,Food and beverages,Bread,40,6,12,252,Cash,7.2,January,Friday,1
+INV0286,09-03-2026,B,Mangaluru,Member,Female,Fashion accessories,Cap,180,1,9,189,Ewallet,5.2,March,Monday,3
+INV0091,29-01-2026,B,Mangaluru,Normal,Male,Electronic accessories,Keyboard,1100,10,550,11550,Credit card,6.5,January,Thursday,1
+INV0119,22-01-2026,C,Mysuru,Member,Female,Sports and travel,Skipping Rope,180,3,27,567,Ewallet,9.4,January,Thursday,1
+INV0083,26-03-2026,A,Bengaluru,Normal,Male,Sports and travel,Yoga Mat,750,5,187.5,3937.5,Ewallet,7.7,March,Thursday,3
+INV0238,26-02-2026,C,Mysuru,Normal,Male,Food and beverages,Rice,70,1,3.5,73.5,Cash,7.1,February,Thursday,2
+INV0297,28-03-2026,C,Mysuru,Normal,Male,Fashion accessories,Cap,180,7,63,1323,Ewallet,5.7,March,Saturday,3
+INV0227,28-01-2026,B,Mangaluru,Member,Female,Electronic accessories,Mouse,650,4,130,2730,Cash,6.4,January,Wednesday,1
+INV0156,14-03-2026,A,Bengaluru,Member,Female,Electronic accessories,Lamp,650,6,195,4095,Cash,5.8,March,Saturday,3
+INV0195,09-01-2026,B,Mangaluru,Normal,Female,Home and lifestyle,Cookware,900,6,270,5670,Ewallet,8.3,January,Friday,1
+INV0210,12-01-2026,A,Bengaluru,Normal,Male,Sports and travel,Yoga Mat,750,8,300,6300,Ewallet,5.3,January,Monday,1
+INV0224,04-02-2026,B,Mangaluru,Normal,Female,Fashion accessories,Scarf,250,2,25,525,Cash,5.5,February,Wednesday,2
+INV0259,09-03-2026,C,Mysuru,Normal,Male,Food and beverages,Bread,40,8,16,336,Ewallet,5.6,March,Monday,3
+INV0223,21-02-2026,B,Mangaluru,Member,Male,Health and beauty,Toothpaste,120,6,36,756,Ewallet,7.8,February,Saturday,2
+INV0158,14-02-2026,B,Mangaluru,Normal,Female,Fashion accessories,Cap,180,2,18,378,Credit card,8.4,February,Saturday,2
+INV0199,07-01-2026,C,Mysuru,Normal,Male,Fashion accessories,Belt,300,6,90,1890,Cash,9,January,Wednesday,1
+INV0151,06-02-2026,B,Mangaluru,Normal,Male,Health and beauty,Moisturizer,350,1,17.5,367.5,Cash,7.9,February,Friday,2
+INV0241,20-03-2026,B,Mangaluru,Normal,Female,Electronic accessories,Earphones,900,5,225,4725,Cash,6.4,March,Friday,3
+INV0144,24-03-2026,C,Mysuru,Member,Female,Electronic accessories,Earphones,900,8,360,7560,Credit card,9.2,March,Tuesday,3
+INV0254,18-01-2026,B,Mangaluru,Normal,Male,Health and beauty,Shampoo,250,3,37.5,787.5,Cash,5,January,Sunday,1
+INV0077,25-02-2026,B,Mangaluru,Member,Male,Health and beauty,Moisturizer,350,3,52.5,1102.5,Ewallet,9,February,Wednesday,2
+INV0114,25-03-2026,A,Bengaluru,Member,Female,Health and beauty,Face Wash,220,6,66,1386,Credit card,8.9,March,Wednesday,3
+INV0060,27-03-2026,A,Bengaluru,Normal,Male,Sports and travel,Yoga Mat,750,8,300,6300,Ewallet,9.1,March,Friday,3
+INV0250,24-01-2026,A,Bengaluru,Normal,Female,Food and beverages,Juice,55,8,22,462,Cash,6.5,January,Saturday,1
+INV0007,30-01-2026,C,Mysuru,Member,Male,Fashion accessories,Belt,300,2,30,630,Credit card,7.3,January,Friday,1
+INV0182,27-02-2026,A,Bengaluru,Member,Female,Sports and travel,Skipping Rope,180,5,45,945,Credit card,9.8,February,Friday,2
+INV0031,10-02-2026,A,Bengaluru,Member,Female,Electronic accessories,Keyboard,1100,1,55,1155,Ewallet,7.4,February,Tuesday,2
+INV0023,12-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Handbag,850,1,42.5,892.5,Credit card,8.3,February,Thursday,2
+INV0262,08-01-2026,C,Mysuru,Normal,Male,Sports and travel,Backpack,1200,10,600,12600,Ewallet,5.1,January,Thursday,1
+INV0057,10-01-2026,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250,10,125,2625,Ewallet,7.9,January,Saturday,1
+INV0140,19-01-2026,A,Bengaluru,Member,Male,Electronic accessories,USB Cable,250,5,62.5,1312.5,Cash,5.5,January,Monday,1
+INV0147,13-01-2026,B,Mangaluru,Member,Female,Electronic accessories,Keyboard,1100,6,330,6930,Credit card,7.3,January,Tuesday,1
+INV0290,13-01-2026,C,Mysuru,Member,Female,Sports and travel,Yoga Mat,750,2,75,1575,Cash,8.1,January,Tuesday,1
+INV0243,15-03-2026,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650,2,65,1365,Credit card,9.8,March,Sunday,3
+INV0203,20-03-2026,B,Mangaluru,Normal,Male,Sports and travel,Football,600,6,180,3780,Ewallet,9.9,March,Friday,3
+INV0220,15-03-2026,C,Mysuru,Normal,Female,Electronic accessories,Earphones,900,4,180,3780,Credit card,9.4,March,Sunday,3
+INV0273,05-03-2026,C,Mysuru,Member,Male,Fashion accessories,Scarf,250,9,112.5,2362.5,Cash,8.4,March,Thursday,3
+INV0226,01-03-2026,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250,9,112.5,2362.5,Credit card,5.1,March,Sunday,3
+INV0117,13-01-2026,B,Mangaluru,Member,Male,Fashion accessories,Handbag,850,7,297.5,6247.5,Cash,8.5,January,Tuesday,1
+INV0067,27-03-2026,B,Mangaluru,Normal,Female,Food and beverages,Juice,55,6,16.5,346.5,Credit card,9.6,March,Friday,3
+INV0284,05-03-2026,A,Bengaluru,Normal,Male,Sports and travel,Skipping Rope,180,4,36,756,Credit card,9.8,March,Thursday,3
+INV0093,16-02-2026,B,Mangaluru,Member,Female,Health and beauty,Shampoo,280,3,42,882,Credit card,5,February,Monday,2
+INV0020,30-03-2026,C,Mysuru,Member,Male,Sports and travel,Yoga Mat,750,9,337.5,7087.5,Credit card,10,March,Monday,3
+INV0146,16-02-2026,A,Bengaluru,Normal,Male,Fashion accessories,Belt,300,10,150,3150,Ewallet,7.7,February,Monday,2
+INV0080,15-02-2026,B,Mangaluru,Normal,Male,Fashion accessories,Scarf,250,4,50,1050,Credit card,9.4,February,Sunday,2
+INV0198,09-02-2026,A,Bengaluru,Normal,Male,Fashion accessories,Handbag,850,6,255,5355,Credit card,5.2,February,Monday,2
+INV0126,22-03-2026,C,Mysuru,Member,Male,Health and beauty,Face Wash,220,2,22,462,Credit card,5.2,March,Sunday,3
+INV0073,15-01-2026,B,Mangaluru,Member,Male,Fashion accessories,Cap,180,10,90,1890,Cash,7.9,January,Thursday,1
+INV0016,23-01-2026,B,Mangaluru,Member,Male,Food and beverages,Biscuits,30,9,13.5,283.5,Ewallet,7.5,January,Friday,1
+INV0011,25-03-2026,A,Bengaluru,Normal,Male,Electronic accessories,Earphones,900,4,180,3780,Ewallet,7.3,March,Wednesday,3
+INV0166,25-01-2026,C,Mysuru,Normal,Male,Food and beverages,Bread,40,9,18,378,Ewallet,9.8,January,Sunday,1
+INV0109,01-01-2026,B,Mangaluru,Normal,Male,Home and lifestyle,Mug,120,5,30,630,Ewallet,7.9,January,Thursday,1
+INV0098,06-01-2026,B,Mangaluru,Normal,Male,Sports and travel,Football,600,10,300,6300,Ewallet,6.3,January,Tuesday,1
+INV0069,18-02-2026,B,Mangaluru,Normal,Female,Fashion accessories,Handbag,850,5,212.5,4462.5,Credit card,6.6,February,Wednesday,2
+INV0287,09-01-2026,A,Bengaluru,Member,Female,Sports and travel,Yoga Mat,750,4,150,3150,Cash,7.5,January,Friday,1
+INV0038,03-02-2026,B,Mangaluru,Member,Female,Health and beauty,Shampoo,280,3,42,882,Ewallet,7.8,February,Tuesday,2
+INV0017,11-03-2026,A,Bengaluru,Member,Male,Fashion accessories,Belt,300,3,45,945,Credit card,5.1,March,Wednesday,3
+INV0153,21-03-2026,C,Mysuru,Member,Male,Fashion accessories,Scarf,250,9,112.5,2362.5,Cash,5.9,March,Saturday,3
+INV0235,28-03-2026,B,Mangaluru,Member,Male,Food and beverages,Biscuits,30,6,9,189,Ewallet,6.5,March,Saturday,3
+INV0278,25-01-2026,C,Mysuru,Member,Male,Electronic accessories,USB Cable,250,2,25,525,Cash,9.3,January,Sunday,1
+INV0068,17-03-2026,C,Mysuru,Member,Female,Electronic accessories,USB Cable,250,7,87.5,1837.5,Ewallet,7.1,March,Tuesday,3
+INV0110,10-03-2026,C,Mysuru,Normal,Male,Sports and travel,Yoga Mat,750,8,300,6300,Credit card,7.8,March,Tuesday,3
+INV0070,11-01-2026,B,Mangaluru,Normal,Female,Home and lifestyle,Bedsheet,700,5,175,3675,Ewallet,7.7,January,Sunday,1
+INV0032,11-01-2026,C,Mysuru,Member,Female,Fashion accessories,Handbag,850,9,382.5,8032.5,Ewallet,5.3,January,Sunday,1
+INV0183,26-02-2026,B,Mangaluru,Normal,Male,Fashion accessories,Belt,300,10,150,3150,Credit card,7.5,February,Thursday,2
+INV0230,10-01-2026,A,Bengaluru,Normal,Male,Home and lifestyle,Mug,120,5,30,630,Ewallet,6.4,January,Saturday,1
+INV0240,18-02-2026,B,Mangaluru,Normal,Female,Health and beauty,Moisturizer,350,9,157.5,3307.5,Credit card,9.6,February,Wednesday,2
+INV0212,04-01-2026,A,Bengaluru,Normal,Male,Food and beverages,Wallet,450,8,180,3780,Credit card,9,January,Sunday,1
+INV0019,26-03-2026,A,Bengaluru,Normal,Female,Electronic accessories,Power Bank,1200,3,180,3780,Credit card,7.6,March,Thursday,3
+INV0291,11-01-2026,B,Mangaluru,Normal,Male,Home and lifestyle,Lamp,650,7,227.5,4777.5,Credit card,7.8,January,Sunday,1
+INV0097,01-03-2026,C,Mysuru,Normal,Male,Home and lifestyle,Bedsheet,700,2,70,1470,Credit card,7.5,March,Sunday,3
+INV0257,17-02-2026,C,Mysuru,Member,Female,Home and lifestyle,Cookware,900,5,225,4725,Cash,7.4,February,Tuesday,2
+INV0133,18-01-2026,C,Mysuru,Member,Male,Home and lifestyle,Bedsheet,700,2,70,1470,Credit card,10,January,Sunday,1
+INV0087,10-03-2026,B,Mangaluru,Member,Male,Fashion accessories,Belt,300,1,15,315,Cash,9.9,March,Tuesday,3
+INV0260,10-03-2026,C,Mysuru,Member,Female,Electronic accessories,Power Bank,1200,10,600,12600,Credit card,9.3,March,Tuesday,3
+INV0296,27-01-2026,A,Bengaluru,Member,Male,Fashion accessories,Belt,300,1,15,315,Cash,6.5,January,Tuesday,1
+INV0181,26-02-2026,A,Bengaluru,Member,Male,Fashion accessories,Cap,180,3,27,567,Credit card,8.4,February,Thursday,2
+INV0261,04-03-2026,B,Mangaluru,Member,Male,Food and beverages,Rice,70,10,35,735,Cash,7.3,March,Wednesday,3
+INV0174,20-03-2026,B,Mangaluru,Member,Male,Sports and travel,Skipping Rope,180,9,81,1701,Credit card,9.6,March,Friday,3
+INV0141,31-01-2026,A,Bengaluru,Normal,Female,Fashion accessories,Handbag,850,6,255,5355,Cash,6.3,January,Saturday,1
+INV0234,08-02-2026,B,Mangaluru,Member,Male,Fashion accessories,Scarf,250,10,125,2625,Ewallet,7.8,February,Sunday,2
+INV0056,28-03-2026,C,Mysuru,Normal,Female,Home and lifestyle,Cookware,900,4,180,3780,Cash,5.7,March,Saturday,3
+INV0292,25-03-2026,C,Mysuru,Member,Female,Fashion accessories,Belt,300,2,30,630,Credit card,6.9,March,Wednesday,3
+INV0194,03-01-2026,C,Mysuru,Normal,Male,Electronic accessories,Keyboard,1100,9,495,10395,Cash,8.2,January,Saturday,1
+INV0138,24-03-2026,A,Bengaluru,Member,Female,Sports and travel,Football,600,4,120,2520,Credit card,6.2,March,Tuesday,3
+INV0293,31-03-2026,C,Mysuru,Member,Female,Sports and travel,Football,600,1,30,630,Credit card,7.55,March,Tuesday,3
+INV0130,16-02-2026,C,Mysuru,Member,Male,Health and beauty,Moisturizer,350,9,157.5,3307.5,Cash,6.3,February,Monday,2
+INV0039,13-02-2026,B,Mangaluru,Member,Male,Home and lifestyle,Mug,120,4,24,504,Ewallet,7.4,February,Friday,2
+INV0205,09-01-2026,C,Mysuru,Member,Male,Sports and travel,Football,600,3,90,1890,Credit card,6.9,January,Friday,1
+INV0177,17-01-2026,A,Bengaluru,Member,Male,Home and lifestyle,Lamp,650,7,227.5,4777.5,Ewallet,6.9,January,Saturday,1
+INV0173,13-02-2026,A,Bengaluru,Member,Female,Food and beverages,Juice,55,2,5.5,115.5,Cash,6.2,February,Friday,2
+INV0113,13-01-2026,A,Bengaluru,Normal,Female,Electronic accessories,Keyboard,1100,6,330,6930,Ewallet,9.6,January,Tuesday,1
+INV0176,16-02-2026,C,Mysuru,Member,Male,Sports and travel,Water Bottle,300,5,75,1575,Cash,7.9,February,Monday,2
+INV0118,07-02-2026,A,Bengaluru,Normal,Male,Food and beverages,Biscuits,30,1,1.5,31.5,Credit card,5.7,February,Saturday,2
+INV0285,22-01-2026,C,Mysuru,Normal,Female,Fashion accessories,Moisturizer,350,8,140,2940,Credit card,8.6,January,Thursday,1
+INV0279,25-01-2026,B,Mangaluru,Member,Male,Home and lifestyle,Cookware,900,4,180,3780,Cash,8.5,January,Sunday,1
+INV0204,07-03-2026,A,Bengaluru,Member,Female,Food and beverages,Juice,55,6,16.5,346.5,Cash,9.2,March,Saturday,3
+INV0185,16-01-2026,B,Mangaluru,Normal,Female,Electronic accessories,USB Cable,250,9,112.5,2362.5,Cash,6.4,January,Friday,1
+INV0187,19-02-2026,B,Mangaluru,Member,Male,Electronic accessories,Earphones,900,4,180,3780,Cash,5.1,February,Thursday,2
+INV0003,26-01-2026,C,Mysuru,Normal,Female,Electronic accessories,USB Cable,250,9,112.5,2362.5,Credit card,7.9,January,Monday,1
+INV0116,05-01-2026,B,Mangaluru,Member,Female,Home and lifestyle,Bedsheet,700,9,315,6615,Ewallet,8.4,January,Monday,1
+INV0294,09-03-2026,C,Mysuru,Member,Female,Home and lifestyle,Mug,120,2,12,252,Cash,9.5,March,Monday,3
+INV0186,16-02-2026,C,Mysuru,Normal,Male,Fashion accessories,Scarf,250,2,25,525,Cash,7.1,February,Monday,2
+INV0121,06-02-2026,B,Mangaluru,Member,Female,Home and lifestyle,Cookware,900,8,360,7560,Credit card,9.7,February,Friday,2
+INV0222,03-03-2026,A,Bengaluru,Normal,Female,Fashion accessories,Scarf,250,7,87.5,1837.5,Cash,8,March,Tuesday,3
+INV0267,01-03-2026,A,Bengaluru,Member,Male,Food and beverages,Milk,45,5,11.25,236.25,Cash,6.2,March,Sunday,3
+INV0128,04-02-2026,C,Mysuru,Member,Male,Food and beverages,Mug,120,9,54,1134,Credit card,9.8,February,Wednesday,2
+INV0075,14-03-2026,B,Mangaluru,Member,Male,Food and beverages,Soap,80,2,8,168,Ewallet,7.1,March,Saturday,3
+INV0030,31-03-2026,B,Mangaluru,Normal,Female,Sports and travel,Water Bottle,300,7,105,2205,Cash,6.5,March,Tuesday,3
+INV0084,15-02-2026,B,Mangaluru,Normal,Male,Health and beauty,Soap,235,6,70.5,1480.5,Credit card,6.3,February,Sunday,2
+INV0256,01-03-2026,C,Mysuru,Normal,Female,Fashion accessories,Handbag,850,2,85,1785,Credit card,8.4,March,Sunday,3
+INV0108,18-03-2026,C,Mysuru,Member,Female,Fashion accessories,Scarf,250,4,50,1050,Credit card,8.9,March,Wednesday,3
+INV0168,16-02-2026,C,Mysuru,Normal,Male,Food and beverages,Rice,70,8,28,588,Ewallet,6.6,February,Monday,2
+INV0165,16-02-2026,C,Mysuru,Member,Male,Food and beverages,Juice,55,5,13.75,288.75,Cash,5.4,February,Monday,2
+INV0134,18-01-2026,A,Bengaluru,Normal,Male,Food and beverages,Rice,70,9,31.5,661.5,Credit card,8.4,January,Sunday,1
+INV0247,29-03-2026,B,Mangaluru,Member,Female,Health and beauty,Moisturizer,350,2,35,735,Ewallet,9.9,March,Sunday,3
+INV0252,28-02-2026,A,Bengaluru,Normal,Female,Food and beverages,Biscuits,30,3,4.5,94.5,Cash,8.7,February,Saturday,2
+INV0066,10-03-2026,B,Mangaluru,Member,Male,Home and lifestyle,Bedsheet,700,7,245,5145,Cash,6.4,March,Tuesday,3
+INV0209,06-02-2026,C,Mysuru,Normal,Female,Sports and travel,Yoga Mat,750,10,375,7875,Cash,5.7,February,Friday,2
+INV0086,18-03-2026,B,Mangaluru,Normal,Female,Health and beauty,Soap,80,9,36,756,Cash,6.5,March,Wednesday,3
+INV0225,01-02-2026,B,Mangaluru,Member,Male,Sports and travel,Skipping Rope,180,7,63,1323,Ewallet,8.6,February,Sunday,2
+INV0160,02-02-2026,A,Bengaluru,Normal,Male,Home and lifestyle,Storage Box,350,3,52.5,1102.5,Credit card,5,February,Monday,2
+INV0013,12-01-2026,A,Bengaluru,Member,Female,Fashion accessories,Cap,180,8,72,1512,Cash,8.1,January,Monday,1
+INV0036,28-01-2026,C,Mysuru,Normal,Female,Food and beverages,Milk,45,9,20.25,425.25,Credit card,7.55,January,Wednesday,1
+INV0029,08-01-2026,B,Mangaluru,Member,Male,Sports and travel,Yoga Mat,750,7,262.5,5512.5,Ewallet,9.9,January,Thursday,1
+INV0171,18-03-2026,A,Bengaluru,Normal,Male,Health and beauty,Shampoo,280,10,140,2940,Ewallet,7.8,March,Wednesday,3
+INV0143,06-03-2026,C,Mysuru,Member,Female,Electronic accessories,USB Cable,250,8,100,2100,Ewallet,8.9,March,Friday,3
+INV0207,16-02-2026,A,Bengaluru,Normal,Male,Electronic accessories,Power Bank,1200,9,540,11340,Ewallet,6.4,February,Monday,2
+INV0132,11-02-2026,B,Mangaluru,Member,Female,Food and beverages,Bread,40,9,18,378,Ewallet,9.1,February,Wednesday,2
+INV0178,24-03-2026,B,Mangaluru,Normal,Male,Fashion accessories,Cap,180,2,18,378,Cash,6.8,March,Tuesday,3
+INV0052,12-03-2026,B,Mangaluru,Member,Female,Home and lifestyle,Bedsheet,700,5,175,3675,Credit card,8.3,March,Thursday,3
+INV0096,10-01-2026,C,Mysuru,Member,Female,Fashion accessories,Belt,300,3,45,945,Credit card,8,January,Saturday,1
+INV0219,13-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Cap,180,10,90,1890,Cash,5.2,February,Friday,2
+INV0179,25-01-2026,A,Bengaluru,Member,Female,Fashion accessories,Belt,300,8,120,2520,Cash,5.4,January,Sunday,1
+INV0232,26-01-2026,B,Mangaluru,Normal,Female,Electronic accessories,Earphones,900,3,135,2835,Cash,5.2,January,Monday,1
+INV0042,17-02-2026,C,Mysuru,Member,Male,Fashion accessories,Cap,180,1,9,189,Cash,7.55,February,Tuesday,2
+INV0090,16-02-2026,C,Mysuru,Normal,Female,Health and beauty,Shampoo,280,3,42,882,Cash,5.6,February,Monday,2
+INV0229,16-02-2026,B,Mangaluru,Member,Male,Health and beauty,Toothpaste,120,7,42,882,Cash,7.9,February,Monday,2
+INV0137,11-03-2026,A,Bengaluru,Normal,Female,Home and lifestyle,Cookware,900,6,270,5670,Credit card,6.4,March,Wednesday,3
+INV0027,24-01-2026,C,Mysuru,Normal,Male,Sports and travel,Yoga Mat,750,7,262.5,5512.5,Cash,9.4,January,Saturday,1
+INV0255,12-02-2026,B,Mangaluru,Normal,Female,Fashion accessories,Scarf,250,5,62.5,1312.5,Credit card,8.3,February,Thursday,2
+INV0142,15-01-2026,A,Bengaluru,Member,Male,Health and beauty,Moisturizer,350,9,157.5,3307.5,Credit card,8.9,January,Thursday,1
+INV0211,31-03-2026,C,Mysuru,Member,Male,Home and lifestyle,Lamp,650,6,195,4095,Ewallet,6.1,March,Tuesday,3
+INV0001,01-02-2026,C,Mysuru,Member,Female,Food and beverages,Milk,45,5,11.25,236.25,Ewallet,5.5,February,Sunday,2
+INV0276,19-02-2026,B,Mangaluru,Member,Male,Electronic accessories,Keyboard,1100,3,165,3465,Cash,6.7,February,Thursday,2
+INV0280,12-03-2026,C,Mysuru,Normal,Male,Fashion accessories,Scarf,250,6,75,1575,Credit card,7.3,March,Thursday,3
+INV0101,21-01-2026,B,Mangaluru,Normal,Male,Home and lifestyle,Lamp,650,2,65,1365,Ewallet,7.5,January,Wednesday,1
+INV0193,24-01-2026,B,Mangaluru,Member,Male,Fashion accessories,Cap,300,7,105,2205,Cash,9.8,January,Saturday,1
+INV0269,13-01-2026,A,Bengaluru,Member,Male,Fashion accessories,Wallet,450,2,45,945,Ewallet,8.4,January,Tuesday,1
+INV0104,27-01-2026,C,Mysuru,Normal,Female,Sports and travel,Backpack,1200,1,60,1260,Credit card,7.2,January,Tuesday,1
+INV0172,25-03-2026,C,Mysuru,Member,Male,Food and beverages,Juice,55,10,27.5,577.5,Ewallet,7.4,March,Wednesday,3
+INV0099,03-01-2026,A,Bengaluru,Normal,Female,Fashion accessories,Cap,180,10,90,1890,Cash,7.4,January,Saturday,1
+INV0037,26-02-2026,A,Bengaluru,Normal,Female,Home and lifestyle,Lamp,650,3,97.5,2047.5,Ewallet,9.1,February,Thursday,2
+INV0062,22-03-2026,C,Mysuru,Member,Male,Home and lifestyle,Mug,120,8,48,1008,Credit card,5.4,March,Sunday,3
+INV0249,10-03-2026,A,Bengaluru,Member,Male,Food and beverages,Bread,40,4,8,168,Credit card,9.4,March,Tuesday,3
+INV0270,26-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Handbag,850,7,297.5,6247.5,Cash,5.7,February,Thursday,2
+INV0012,10-03-2026,B,Mangaluru,Normal,Male,Fashion accessories,Wallet,450,9,202.5,4252.5,Ewallet,7,March,Tuesday,3
+INV0201,11-01-2026,C,Mysuru,Normal,Female,Home and lifestyle,Cookware,900,7,315,6615,Ewallet,6.5,January,Sunday,1
+INV0275,19-01-2026,B,Mangaluru,Normal,Female,Electronic accessories,Wallet,450,5,112.5,2362.5,Ewallet,7.1,January,Monday,1
+INV0028,07-01-2026,A,Bengaluru,Member,Female,Sports and travel,Skipping Rope,180,2,18,378,Credit card,5.8,January,Wednesday,1
+INV0231,17-01-2026,C,Mysuru,Member,Male,Food and beverages,Soap,80,2,8,168,Credit card,9,January,Saturday,1
+INV0005,19-03-2026,B,Mangaluru,Normal,Female,Food and beverages,Biscuits,30,6,9,189,Ewallet,7.3,March,Thursday,3
+INV0123,16-02-2026,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250,10,125,2625,Cash,9.9,February,Monday,2
+INV0033,01-02-2026,A,Bengaluru,Member,Female,Sports and travel,Football,600,10,300,6300,Credit card,8.3,February,Sunday,2
+INV0245,04-02-2026,B,Mangaluru,Normal,Female,Fashion accessories,Wallet,450,9,202.5,4252.5,Cash,8.1,February,Wednesday,2
+INV0163,15-01-2026,B,Mangaluru,Normal,Female,Health and beauty,Moisturizer,350,5,87.5,1837.5,Credit card,5.9,January,Thursday,1
+INV0221,01-02-2026,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650,8,260,5460,Credit card,5.4,February,Sunday,2
+INV0263,10-01-2026,B,Mangaluru,Member,Male,Food and beverages,Rice,70,10,35,735,Credit card,8.5,January,Saturday,1
+INV0139,12-03-2026,A,Bengaluru,Member,Female,Electronic accessories,Power Bank,1200,2,120,2520,Cash,6.6,March,Thursday,3
+INV0063,10-02-2026,B,Mangaluru,Member,Female,Fashion accessories,Belt,300,6,90,1890,Cash,6.2,February,Tuesday,2
+INV0216,08-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Bread,40,3,6,126,Credit card,9.7,February,Sunday,2
+INV0136,05-01-2026,B,Mangaluru,Normal,Female,Electronic accessories,Mouse,650,5,162.5,3412.5,Credit card,7.2,January,Monday,1
+INV0129,01-03-2026,B,Mangaluru,Member,Female,Health and beauty,Toothpaste,120,2,12,252,Cash,9.3,March,Sunday,3
+INV0298,14-02-2026,C,Mysuru,Member,Female,Health and beauty,Shampoo,280,9,126,2646,Credit card,6.2,February,Saturday,2
+INV0009,01-03-2026,C,Mysuru,Normal,Male,Health and beauty,Face Wash,220,3,33,693,Ewallet,8.4,March,Sunday,3
+INV0071,04-01-2026,B,Mangaluru,Member,Female,Fashion accessories,Handbag,300,1,15,315,Cash,8.1,January,Sunday,1
+INV0272,08-02-2026,C,Mysuru,Normal,Female,Electronic accessories,Power Bank,1200,7,420,8820,Ewallet,9.7,February,Sunday,2
+INV0065,16-03-2026,A,Bengaluru,Member,Male,Fashion accessories,Scarf,250,7,87.5,1837.5,Credit card,5,March,Monday,3
+INV0045,21-01-2026,B,Mangaluru,Member,Male,Sports and travel,Yoga Mat,750,5,187.5,3937.5,Cash,9.3,January,Wednesday,1
+INV0248,25-03-2026,A,Bengaluru,Member,Male,Sports and travel,Backpack,1200,8,480,10080,Credit card,6.4,March,Wednesday,3
+INV0157,26-02-2026,C,Mysuru,Normal,Male,Food and beverages,Milk,45,5,11.25,236.25,Ewallet,7.2,February,Thursday,2
+INV0041,24-02-2026,B,Mangaluru,Member,Female,Fashion accessories,Scarf,250,9,112.5,2362.5,Cash,9.7,February,Tuesday,2
+INV0124,14-03-2026,C,Mysuru,Member,Male,Sports and travel,Water Bottle,300,1,15,315,Credit card,8.9,March,Saturday,3
+INV0283,03-02-2026,A,Bengaluru,Normal,Male,Health and beauty,Face Wash,220,1,11,231,Cash,6,February,Tuesday,2
+INV0217,11-01-2026,A,Bengaluru,Normal,Female,Home and lifestyle,Mug,120,5,30,630,Ewallet,9.8,January,Sunday,1
+INV0154,01-01-2026,C,Mysuru,Member,Female,Home and lifestyle,Lamp,650,6,195,4095,Ewallet,8.3,January,Thursday,1
+INV0024,15-03-2026,A,Bengaluru,Normal,Female,Electronic accessories,Power Bank,1200,10,600,12600,Credit card,9,March,Sunday,3
+INV0268,15-01-2026,B,Mangaluru,Member,Male,Fashion accessories,Belt,300,4,60,1260,Cash,8.8,January,Thursday,1
+INV0111,25-01-2026,C,Mysuru,Member,Male,Sports and travel,Backpack,1200,6,360,7560,Cash,9.3,January,Sunday,1
+INV0082,24-03-2026,B,Mangaluru,Normal,Male,Electronic accessories,Power Bank,1200,8,480,10080,Cash,5.5,March,Tuesday,3
+INV0237,18-02-2026,B,Mangaluru,Member,Female,Fashion accessories,Cap,180,10,90,1890,Cash,7.9,February,Wednesday,2
+INV0208,08-03-2026,A,Bengaluru,Normal,Female,Food and beverages,Rice,70,8,28,588,Credit card,8.9,March,Sunday,3
+INV0213,09-01-2026,C,Mysuru,Normal,Male,Fashion accessories,Cap,180,2,18,378,Credit card,8.6,January,Friday,1
+INV0040,06-01-2026,A,Bengaluru,Member,Male,Food and beverages,Juice,55,5,13.75,288.75,Cash,8.2,January,Tuesday,1
+INV0288,03-03-2026,B,Mangaluru,Normal,Female,Food and beverages,Bread,40,10,20,420,Cash,7.7,March,Tuesday,3
+INV0299,18-03-2026,A,Bengaluru,Normal,Male,Home and lifestyle,Mug,300,10,150,3150,Cash,8.2,March,Wednesday,3
+INV0266,16-01-2026,C,Mysuru,Member,Male,Electronic accessories,Power Bank,1200,6,360,7560,Ewallet,7.55,January,Friday,1
+INV0200,13-02-2026,B,Mangaluru,Member,Male,Sports and travel,Backpack,1200,7,420,8820,Credit card,7.5,February,Friday,2
+INV0015,04-02-2026,C,Mysuru,Normal,Female,Food and beverages,Milk,45,9,20.25,425.25,Credit card,7.2,February,Wednesday,2
+INV0048,03-02-2026,C,Mysuru,Member,Male,Home and lifestyle,Cookware,900,2,90,1890,Cash,5.5,February,Tuesday,2
+INV0095,03-02-2026,C,Mysuru,Member,Male,Sports and travel,Football,600,4,120,2520,Cash,7.7,February,Tuesday,2
+INV0282,17-02-2026,C,Mysuru,Normal,Male,Sports and travel,Water Bottle,300,4,60,1260,Cash,7.8,February,Tuesday,2
+INV0228,10-03-2026,C,Mysuru,Member,Female,Health and beauty,Moisturizer,350,5,87.5,1837.5,Credit card,5.7,March,Tuesday,3
+INV0281,16-02-2026,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650,5,162.5,3412.5,Cash,9,February,Monday,2
+INV0202,16-02-2026,A,Bengaluru,Normal,Male,Food and beverages,Biscuits,30,5,7.5,157.5,Cash,8.4,February,Monday,2
+INV0162,28-02-2026,C,Mysuru,Member,Male,Food and beverages,Juice,55,1,2.75,57.75,Ewallet,7.1,February,Saturday,2
+INV0044,21-01-2026,B,Mangaluru,Member,Male,Electronic accessories,Power Bank,1200,4,240,5040,Cash,5.9,January,Wednesday,1
+INV0218,10-03-2026,B,Mangaluru,Member,Female,Fashion accessories,Belt,300,10,150,3150,Ewallet,9.7,March,Tuesday,3
+INV0191,28-02-2026,A,Bengaluru,Member,Female,Fashion accessories,Scarf,250,10,125,2625,Credit card,8,February,Saturday,2
+INV0106,15-01-2026,C,Mysuru,Normal,Female,Sports and travel,Football,600,4,120,2520,Ewallet,9.2,January,Thursday,1
+INV0054,16-03-2026,B,Mangaluru,Normal,Male,Home and lifestyle,Storage Box,350,7,122.5,2572.5,Credit card,7.2,March,Monday,3
+INV0002,24-02-2026,C,Mysuru,Member,Female,Electronic accessories,USB Cable,250,10,125,2625,Cash,6.1,February,Tuesday,2
+INV0050,08-03-2026,A,Bengaluru,Member,Male,Health and beauty,Moisturizer,350,1,17.5,367.5,Credit card,5.3,March,Sunday,3
+INV0081,08-03-2026,C,Mysuru,Member,Female,Home and lifestyle,Mug,120,1,6,126,Cash,8.6,March,Sunday,3
+INV0206,28-03-2026,C,Mysuru,Normal,Male,Food and beverages,Bread,40,3,6,126,Credit card,7.2,March,Saturday,3
+INV0035,10-02-2026,C,Mysuru,Member,Female,Health and beauty,Toothpaste,120,8,48,1008,Credit card,8.1,February,Tuesday,2
+INV0264,05-01-2026,C,Mysuru,Normal,Male,Food and beverages,Milk,45,8,18,378,Cash,8.8,January,Monday,1
+INV0092,21-03-2026,C,Mysuru,Member,Female,Sports and travel,Water Bottle,300,10,150,3150,Cash,8.1,March,Saturday,3
+INV0053,14-03-2026,B,Mangaluru,Normal,Male,Health and beauty,Face Wash,220,10,110,2310,Credit card,9.2,March,Saturday,3
+INV0265,18-02-2026,C,Mysuru,Normal,Male,Food and beverages,Moisturizer,350,6,105,2205,Credit card,5.4,February,Wednesday,2
+INV0242,27-01-2026,B,Mangaluru,Normal,Male,Fashion accessories,Belt,300,5,75,1575,Credit card,6.7,January,Tuesday,1
+INV0014,19-02-2026,C,Mysuru,Normal,Male,Sports and travel,Skipping Rope,180,2,18,378,Ewallet,6.3,February,Thursday,2
+INV0089,03-03-2026,B,Mangaluru,Member,Female,Fashion accessories,Handbag,850,5,212.5,4462.5,Credit card,7.5,March,Tuesday,3
+INV0167,19-01-2026,C,Mysuru,Normal,Female,Fashion accessories,Wallet,450,2,45,945,Cash,8,January,Monday,1
+INV0135,17-03-2026,C,Mysuru,Member,Male,Health and beauty,Soap,80,7,28,588,Ewallet,5.5,March,Tuesday,3
+INV0295,06-01-2026,C,Mysuru,Member,Male,Electronic accessories,Mouse,650,5,162.5,3412.5,Ewallet,7.8,January,Tuesday,1
+INV0244,11-01-2026,A,Bengaluru,Normal,Male,Home and lifestyle,Cookware,300,5,75,1575,Ewallet,6.3,January,Sunday,1
+INV0055,16-02-2026,A,Bengaluru,Member,Male,Electronic accessories,Mouse,650,3,97.5,2047.5,Ewallet,8.3,February,Monday,2
+INV0051,26-03-2026,C,Mysuru,Member,Male,Home and lifestyle,Mug,120,6,36,756,Ewallet,6.5,March,Thursday,3
+INV0175,07-01-2026,B,Mangaluru,Normal,Female,Sports and travel,Water Bottle,300,10,150,3150,Credit card,5.5,January,Wednesday,1
+INV0190,24-02-2026,A,Bengaluru,Member,Male,Electronic accessories,Keyboard,1100,9,495,10395,Cash,6.5,February,Tuesday,2
+INV0188,18-01-2026,A,Bengaluru,Member,Male,Health and beauty,Toothpaste,120,3,18,378,Credit card,8.5,January,Sunday,1
+INV0170,27-02-2026,C,Mysuru,Member,Female,Food and beverages,Biscuits,30,8,12,252,Credit card,9.2,February,Friday,2
+INV0059,31-03-2026,A,Bengaluru,Normal,Female,Sports and travel,Yoga Mat,750,3,112.5,2362.5,Ewallet,6.2,March,Tuesday,3
+INV0049,19-03-2026,B,Mangaluru,Member,Male,Home and lifestyle,Lamp,650,7,227.5,4777.5,Ewallet,6,March,Thursday,3
+INV0236,02-03-2026,C,Mysuru,Normal,Female,Health and beauty,Shampoo,280,10,140,2940,Ewallet,5.3,March,Monday,3
+INV0253,20-03-2026,B,Mangaluru,Normal,Male,Electronic accessories,Power Bank,1200,3,180,3780,Ewallet,6.6,March,Friday,3
+INV0022,17-03-2026,A,Bengaluru,Member,Female,Electronic accessories,Keyboard,1100,4,220,4620,Cash,8.5,March,Tuesday,3
+INV0161,18-02-2026,C,Mysuru,Member,Male,Sports and travel,Yoga Mat,750,3,112.5,2362.5,Cash,7,February,Wednesday,2
+INV0277,10-03-2026,A,Bengaluru,Member,Female,Sports and travel,Water Bottle,300,2,30,630,Credit card,6.9,March,Tuesday,3
+INV0192,31-01-2026,A,Bengaluru,Member,Male,Health and beauty,Soap,80,10,40,840,Credit card,5,January,Saturday,1
+INV0258,23-02-2026,B,Mangaluru,Normal,Female,Health and beauty,Soap,80,6,24,504,Cash,8.4,February,Monday,2
+INV0150,17-01-2026,A,Bengaluru,Member,Male,Sports and travel,Football,600,6,180,3780,Ewallet,5.6,January,Saturday,1
+INV0131,16-03-2026,A,Bengaluru,Normal,Male,Sports and travel,Water Bottle,300,5,75,1575,Cash,8.4,March,Monday,3
+INV0152,14-01-2026,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250,4,50,1050,Cash,7.55,January,Wednesday,1
+INV0100,16-03-2026,C,Mysuru,Normal,Male,Sports and travel,Water Bottle,300,3,45,945,Cash,7.4,March,Monday,3
+INV0088,14-01-2026,C,Mysuru,Member,Male,Home and lifestyle,Storage Box,350,6,105,2205,Credit card,7.4,January,Wednesday,1
+INV0215,16-02-2026,B,Mangaluru,Member,Female,Health and beauty,Soap,80,6,24,504,Credit card,7.5,February,Monday,2
+INV0122,28-02-2026,C,Mysuru,Normal,Female,Home and lifestyle,Bedsheet,700,5,175,3675,Credit card,9.3,February,Saturday,2
+INV0021,27-02-2026,C,Mysuru,Member,Female,Home and lifestyle,Bedsheet,700,9,315,6615,Cash,5.3,February,Friday,2
+INV0189,20-03-2026,A,Bengaluru,Member,Female,Health and beauty,Moisturizer,350,8,140,2940,Cash,6.3,March,Friday,3
+INV0072,14-03-2026,A,Bengaluru,Member,Male,Fashion accessories,Scarf,250,2,25,525,Ewallet,6.3,March,Saturday,3
+INV0107,04-02-2026,B,Mangaluru,Normal,Male,Health and beauty,Toothpaste,120,9,54,1134,Credit card,6.2,February,Wednesday,2
+INV0271,15-03-2026,B,Mangaluru,Normal,Female,Fashion accessories,Cap,180,6,54,1134,Credit card,9.4,March,Sunday,3
+INV0103,01-03-2026,B,Mangaluru,Normal,Female,Electronic accessories,USB Cable,250,9,112.5,2362.5,Cash,7.6,March,Sunday,3

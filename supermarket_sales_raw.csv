@@ -1,0 +1,308 @@
+Invoice_ID,Date,Branch,City,Customer_Type,Gender,Product_Line,Product,Unit_Price,Quantity,Tax_5pct,Total,Payment,Rating
+INV0184,2026-01-18,B,Mangaluru,Normal,Female,Fashion accessories,Wallet,450.0,10.0,225.0,4725.0,Ewallet,7.4
+INV0061,2026-01-21,C,Mysuru,Normal,Male,Food & Beverages,Skipping Rope,180.0,8.0,72.0,1512.0,Credit card,8.8
+INV0125,2026-03-23,A,Bengaluru,Member,Male,Electronic accessories,Earphones,900.0,4.0,180.0,3780.0,,8.8
+INV0094,2026-02-07,B,Mangaluru,Member,Female,Health and beauty,Soap,80.0,8.0,32.0,672.0,credit card ,8.5
+INV0064,2026-02-23,C,Mysuru,Normal,Male,Fashion accessories,Wallet,450.0,2.0,45.0,945.0,Ewallet,7.3
+INV0010,2026-01-30,A,Bengaluru,,Male,Health and beauty,Toothpaste,120.0,1.0,6.0,126.0,Credit card,6.3
+INV0148,2026-02-21,A,Bengaluru,Normal,Female,Sports and travel,Water Bottle,300.0,8.0,120.0,2520.0,Credit card,7.1
+INV0159,2026-01-06,C,Mysuru,Member,Male,Sports and travel,Skipping Rope,180.0,5.0,45.0,945.0,Ewallet,5.3
+INV0169,2026-03-22,B,Mangaluru,Normal,Male,Food and beverages,Juice,55.0,8.0,22.0,462.0,Ewallet,5.3
+INV0034,2026-01-27,C,Mysuru,Normal,Female,Electronic accessories,Earphones,900.00,5.0,225.0,4725.0,Credit card,7.0
+INV0006,2026-02-07,A,Bengaluru,Normal,Female,Sports and travel,Football,600.0,9.0,270.0,5670.0,Ewallet,5.3
+INV0145,2026-02-26,B,Mangaluru,Member,Female,Health and beauty,Shampoo,280.0,8.0,112.0,2352.0,Credit card,8.0
+INV0046,2026-02-09,A,Bengaluru,Member,Female,Fashion accessories,Scarf,250.0,6.0,75.0,1575.0,Cash,8.3
+INV0180,2026-01-05,A,Bengaluru,Normal,Female,Electronic accessories,Keyboard,1100.0,9.0,495.0,10395.0,Ewallet,6.9
+INV0115,2026-03-25,B,Mangaluru,Member,Male,Home and lifestyle,Mug,120.0,7.0,42.0,882.0,Ewallet,9.3
+INV0047,2026-02-05,B,Mangaluru,Normal,Male,Home and lifestyle,Lamp,650.0,2.0,65.0,1365.0,Ewallet,9.9
+INV0246,2026-03-27,C,Mysuru,Member,Female,Fashion accessories,Wallet,450.0,1.0,22.5,472.5,Cash,5.5
+INV0300,2026-03-12,B,Mangaluru,Normal,Male,Sports and travel,Yoga Mat,750.00,6.0,225.0,4725.0,Cash,8.4
+INV0214,2026-01-10,C,Mysuru,Member,Male,Sports and travel,Backpack,1200.0,10.0,600.0,12600.0,Ewallet,5.4
+INV0196,2026-01-06,A,Bengaluru,Normal,Male,Electronic accessories,Earphones,900.0,3.0,135.0,2835.0,Ewallet,5.9
+INV0155,2026-03-09,A,Bengaluru,Member,Male,Fashion accessories,Handbag,850.0,2.0,85.0,1785.0,Credit card,7.3
+INV0274,2026-01-20,C,Mysuru,Normal,Male,Home and lifestyle,Bedsheet,,7.0,245.0,5145.0,Cash,8.8
+INV0251,02/28/2026,C,Mysuru,Normal,Female,Food and beverages,Biscuits,30.0,5.0,7.5,157.5,Ewallet,7.3
+INV0026,2026-02-21,A,Bengaluru,Normal,Female,Health and beauty,Shampoo,280.0,1.0,14.0,294.0,Cash,6.0
+INV0149,2026-03-29,C,Mysuru,Normal,Female,Home and lifestyle,Lamp,650.0,3.0,97.5,2047.5,Cash,9.2
+INV0164,2026-02-25,C,Mysuru,Member,Female,Sports and travel,Water Bottle,300.0,2.0,30.0,630.0,Credit card,7.9
+INV0004,2026-02-05,A,Bengaluru,Member,Female,Fashion accessories,Scarf,250.0,6.0,75.0,1575.0,Credit card,5.5
+INV0105,2026-03-22,C,Mysuru,Member,Female,Sports and travel,Football,600.0,1.0,30.0,630.0,Credit card,7.8
+INV0112,2026-02-18,B,Mangaluru,Normal,Female,Food and beverages,Biscuits,30.0,8.0,12.0,252.0,Credit card,
+INV0127,2026-02-07,B,Mangaluru,Normal,Male,Health and beauty,Face Wash,220.0,2.0,22.0,462.0,Cash,
+INV0233,2026-02-28,C,Mysuru,Member,Female,Home and lifestyle,Bedsheet,700.0,-2,315.0,6615.0,Credit card,9.7
+INV0289,2026-02-05,B,Mangaluru,Normal,Female,Food and beverages,Milk,45.0,9.0,20.25,425.25,Ewallet,9.1
+INV0085,2026-01-16,A,Bengaluru,Member,Female,Health and beauty,Face Wash,220.0,6.0,66.0,1386.0,Cash,8.7
+INV0043,2026-03-29,B,Mangaluru,Member,Female,Food and beverages,Biscuits,30.0,4.0,6.0,126.0,Credit card,
+INV0018,2026-01-31,B,Mangaluru,Member,Female,Home and lifestyle,Storage Box,350.0,1.0,17.5,367.5,Ewallet,7.4
+INV0197,2026-01-18,C,Mysuru,Member,Male,Sports and travel,Backpack,1200.0,50,180.0,3780.0,Cash,6.5
+INV0078,2026-03-17,C,Mysuru,Normal,Male,Sports and travel,Backpack,1200.0,7.0,420.0,8820.0,Cash,9.2
+INV0239,2026-03-02,A,Bengaluru,Member,Female,Sports and travel,Skipping Rope,,10.0,90.0,1890.0,Ewallet,6.0
+INV0025,2026-02-15,A,Bengaluru,Normal,Male,Food and beverages,Milk,45.0,7.0,15.75,330.75,Credit card,9.3
+INV0058,2026-02-21,C,Mysuru,Member,Female,Health and beauty,Moisturizer,350.0,8,140.0,2940.0,Ewallet,8.4
+INV0074,2026-01-26,B,Mangaluru,Member,Female,Electronic accessories,Mouse,650.0,7.0,227.5,4777.5,Cash,8.5
+INV0079,2026-03-01,A,Bengaluru,Normal,Male,Home and lifestyle,Bedsheet,700.0,4.0,140.0,2940.0,Cash,7.5
+INV0102,2026-02-28,C,Mysuru,Member,Male,Sports and travel,Skipping Rope,180.0,1.0,9.0,189.0,Credit card,
+INV0120,2026-03-16,C,Mysuru,Member,Female,Health and beauty,Face Wash,220.0,8.0,88.0,1848.0,Credit card,8.2
+INV0008,2026-01-27,B,Mangaluru,Normal,Female,Fashion accessories,Belt,300.0,6.0,90.0,1890.0,Ewallet,8.2
+INV0076,2026-01-02,B,Mangaluru,Normal,Male,Food and beverages,Bread,40.0,6.0,12.0,252.0,Cash,7.2
+INV0286,2026-03-09,B,Mangaluru,Member,Female,Fashion accessories,Cap,180.0,1.0,9.0,189.0,Ewallet,5.2
+INV0091,2026-01-29,B,Mangaluru,Normal,Male,Electronic accessories,Keyboard,1100.0,10.0,550.0,11550.0,Credit card,6.5
+INV0119,2026-01-22,C,Mysuru,Member,Female,Sports and travel,Skipping Rope,180.0,3.0,27.0,567.0,Ewallet,9.4
+INV0083,2026-03-26,A,Bengaluru,Normal,Male,Sports and travel,Yoga Mat,750.0,5.0,187.5,3937.5,Ewallet,7.7
+INV0238,2026-02-26,C,Mysuru,Normal,Male,Food and beverages,Rice,70.0,1.0,3.5,73.5,Cash,7.1
+INV0297,2026-03-28,C,Mysuru,Normal,Male,Fashion accessories,Cap,180.0,7.0,63.0,1323.0,Ewallet,5.7
+INV0227,2026-01-28,B,Mangaluru,,Female,Electronic accessories,Mouse,650.0,4.0,130.0,2730.0,Cash,6.4
+INV0156,2026-03-14,A,Bengaluru,Member,Female,Electronic Accessories,Lamp,650.0,,195.0,4095.0,Cash,5.8
+INV0195,2026-01-09,B,Mangaluru,Normal,Female,Home and lifestyle,Cookware,900.0,6.0,270.0,5670.0,Ewallet,8.3
+INV0210,2026-01-12,A,Bengaluru,Normal,Male,Sports and travel,Yoga Mat,750.00,8.0,300.0,6300.0,Ewallet,5.3
+INV0224,2026-02-04,B,Mangaluru,Normal,Female,Fashion accessories,Scarf,250.0,2.0,25.0,525.0,Cash,5.5
+INV0259,2026-03-09,C,Mysuru,Normal,,Food and beverages,Bread,40.0,8.0,16.0,336.0,Ewallet,5.6
+INV0223,2026-02-21,B,Mangaluru,Member,Male,Health and beauty,Toothpaste,120.0,6.0,36.0,756.0,Ewallet,7.8
+INV0158,2026-02-14,B,Mangaluru,Normal,Female,Fashion accessories,Cap,180.0,2.0,18.0,378.0,Credit card,8.4
+INV0199,2026-01-07,C,Mysuru,Normal,,Fashion accessories,Belt,300.0,6.0,90.0,1890.0,Cash,9.0
+INV0151,2026-02-06,B,Mangaluru,Normal,Male,Health and beauty,Moisturizer,350.0,1.0,17.5,367.5,Cash,7.9
+INV0241,2026-03-20,B,Mangaluru,Normal,Female,Electronic accessories,Earphones,900.0,5.0,225.0,4725.0,Cash,6.4
+INV0144,2026-03-24,C,Mysuru,Member,Female,Electronic accessories,Earphones,900.0,8.0,360.0,7560.0,Credit card,9.2
+INV0254,2026-01-18,B,Mangaluru,Normal,Male,Health and beauty,Shampoo,9999,3,42.0,882.0,Cash,5.0
+INV0077,2026-02-25,B,Mangaluru,Member,Male,Health and beauty,Moisturizer,350.0,3.0,52.5,1102.5,Ewallet,9.0
+INV0114,2026-03-25,A,Bengaluru,Member,Female,Health and beauty,Face Wash,220.00,,77.0,1617.0,Credit card,8.9
+INV0060,2026-03-27,A,Bengaluru,Normal,Male,Sports and travel,Yoga Mat,750.0,8.0,300.0,6300.0,Ewallet,9.1
+INV0250,2026-01-24,A,Bengaluru,Normal,Female,Food and beverages,Juice,55.0,8.0,22.0,462.0,Cash,6.5
+INV0007,2026-01-30,C,Mysuru,Member,Male,Fashion accessories,Belt,300.0,2.0,30.0,630.0,Credit card,7.3
+INV0182,2026-02-27,A,Bengaluru,Member,Female,Sports and travel,Skipping Rope,180.0,5.0,45.0,945.0,Credit card,9.8
+INV0031,2026-02-10,A,Bengaluru,Member,Female,Electronic accessories,Keyboard,1100.0,1.0,55.0,1155.0,Ewallet,7.4
+INV0023,2026-02-12,A,Bengaluru,Member,Female,Fashion accessories,Handbag,850.0,1.0,42.5,892.5,Credit card,8.3
+INV0262,2026-01-08,C,Mysuru,Normal,Male,Sports and travel,Backpack,1200.0,10.0,600.0,12600.0,Ewallet,5.1
+INV0057,2026-01-10,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250.0,10.0,125.0,2625.0,Ewallet,7.9
+INV0140,2026-01-19,A,Bengaluru,Member,Male,Electronic accessories,USB Cable,250.0,5.0,62.5,1312.5,Cash,5.5
+INV0147,2026-01-13,B,Mangaluru,Member,Female,Electronic accessories,Keyboard,1100.0,,385.0,8085.0,Credit card,7.3
+INV0290,2026-01-13,C,Mysuru,Member,Female,Sports and travel,Yoga Mat,750.0,2.0,75.0,1575.0,Cash,8.1
+INV0243,2026-03-15,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650.0,2.0,65.0,1365.0,Credit card,9.8
+INV0203,2026-03-20,B,Mangaluru,Normal,Male,Sports and travel,Football,600.0,6.0,180.0,3780.0,Ewallet,9.9
+INV0220,2026-03-15,C,Mysuru,Normal,Female,Electronic accessories,Earphones,900.0,4.0,180.0,3780.0,Credit card,9.4
+INV0273,2026-03-05,C,Mysuru,Member,Male,Fashion accessories,Scarf,250.0,9.0,112.5,2362.5,cash,8.4
+INV0226,2026-03-01,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250.0,9.0,112.5,2362.5,Credit card,5.1
+INV0117,2026-01-13,B,Mangaluru,Member,Male,Fashion accessories,Handbag,850.0,7.0,297.5,6247.5,Cash,8.5
+INV0067,2026-03-27,B,Mangaluru,Normal,Female,Food and beverages,Juice,55.0,6.0,16.5,346.5,Credit card,9.6
+INV0115,2026-03-25,B,Mangaluru,Member,Male,Home and lifestyle,Mug,120.0,7.0,42.0,882.0,Ewallet,9.3
+INV0284,2026-03-05,A,Bengaluru,Normal,Male,Sports and travel,Skipping Rope,180.0,4.0,36.0,756.0,Credit card,9.8
+INV0093,31-01-2026,B,Mangaluru,Member,Female,Health and beauty,Shampoo,280.0,3.0,42.0,882.0,credit card ,5.0
+INV0020,2026-03-30,C,Mysuru,Member,Male,Sports and travel,Yoga Mat,750.0,9.0,337.5,7087.5,Credit card,10.0
+INV0146,23-03-2026,A,Bengaluru,Normal,Male,Fashion accessories,Belt,300.0,10.0,150.0,3150.0,Ewallet,7.7
+INV0080,2026-02-15,B,Mangaluru,Normal,Male,Fashion accessories,Scarf,250.0,4.0,50.0,1050.0,Credit card,9.4
+INV0198,2026-02-09,A,Bengaluru,Normal,Male,Fashion accessories,Handbag,850.0,6.0,255.0,5355.0,Credit card,5.2
+INV0126,2026-03-22,C,Mysuru,Member,Male,Health and beauty,Face Wash,220.0,2.0,22.0,462.0,Credit card,5.2
+INV0073,2026-01-15,B,Mangaluru,Member,Male,Fashion accessories,Cap,180.0,10.0,90.0,1890.0,Cash,7.9
+INV0016,2026-01-23,B,Mangaluru,Member,Male,Food and beverages,Biscuits,30.0,9.0,13.5,283.5,Ewallet,7.5
+INV0011,2026-03-25,A,Bengaluru,Normal,Male,Electronic accessories,Earphones,900.0,4.0,180.0,3780.0,Ewallet,7.3
+INV0166,2026-01-25,C,Mysuru,Normal,Male,Food and beverages,Bread,40.0,9.0,18.0,378.0,Ewallet,9.8
+INV0109,2026-01-01,B,Mangaluru,Normal,Male,Home and lifestyle,Mug,120.0,5.0,30.0,630.0,Ewallet,7.9
+INV0098,2026-01-06,B,Mangaluru,Normal,Male,Sports and travel,Football,600.0,10.0,300.0,6300.0,Ewallet,6.3
+INV0069,2026-02-18,B,Mangaluru,Normal,Female,Fashion accessories,Handbag,850.0,5.0,212.5,4462.5,Credit card,6.6
+INV0287,2026-01-09,A,Bengaluru,Member,Female,Sports and travel,Yoga Mat,750.0,4.0,150.0,3150.0,Cash,7.5
+INV0038,2026-02-03,B,Mangaluru,Member,Female,Health and beauty,Shampoo,280.0,3.0,42.0,882.0,Ewallet,7.8
+INV0017,2026-03-11,A,Bengaluru,Member,Male,Fashion accessories,Belt,300.0,3.0,45.0,945.0,Credit card,5.1
+INV0153,2026-03-21,C,Mysuru,,Male,Fashion accessories,Scarf,250.0,9.0,112.5,2362.5,Cash,5.9
+INV0235,2026-03-28,B,Mangaluru,Member,Male,Food and beverages,Biscuits,30.0,6.0,9.0,189.0,Ewallet,6.5
+INV0278,2026-01-25,C,Mysuru,Member,Male,Electronic accessories,USB Cable,250.0,2.0,25.0,525.0,Cash,9.3
+INV0068,2026-03-17,C,Mysuru,Member,Female,Electronic accessories,USB Cable,250.0,7.0,87.5,10.0,Ewallet,7.1
+INV0110,2026-03-10,C,Mysuru,Normal,Male,Sports and travel,Yoga Mat,750.0,8.0,300.0,6300.0,Credit card,7.8
+INV0070,2026-01-11,B,Mangaluru,Normal,Female,Home and lifestyle,Bedsheet,700.0,5.0,175.0,3675.0,Ewallet,7.7
+INV0032,2026-01-11,C,Mysuru,Member,Female,Fashion accessories,Handbag,850.0,9.0,382.5,8032.5,Ewallet,5.3
+INV0183,2026-02-26,B,Mangaluru,Normal,Male,Fashion accessories,Belt,300.0,10.0,150.0,3150.0,Credit card,7.5
+INV0230,2026-01-10,A,Bengaluru,Normal,Male,Home and lifestyle,Mug,120.0,5.0,30.0,630.0,Ewallet,6.4
+INV0240,2026-02-18,B,Mangaluru,Normal,Female,Health and beauty,Moisturizer,350.0,9.0,157.5,3307.5,Credit card,9.6
+INV0212,2026-01-04,A,Bengaluru,Normal,Male,food and beverages,Wallet,450.0,8.0,180.0,3780.0,Credit card,9.0
+INV0019,2026-03-26,A,Bengaluru,Normal,Female,Electronic accessories,Power Bank,1200.0,3.0,180.0,3780.0,Credit card,7.6
+INV0291,2026-01-11,B,Mangaluru,Normal,Male,Home and lifestyle,Lamp,650.0,7.0,227.5,1.0,Credit card,7.8
+INV0097,2026-03-01,C,Mysuru,Normal,Male,Home and lifestyle,Bedsheet,700.0,2.0,70.0,1470.0,Credit card,7.5
+INV0257,2026-02-17,C,Mysuru,Member,Female,Home and lifestyle,Cookware,900.0,5.0,225.0,4725.0,Cash,7.4
+INV0133,2026-01-18,C,Mysuru,Member,,Home and lifestyle,Bedsheet,700.0,2.0,70.0,1470.0,Credit card,10.0
+INV0087,2026-03-10,B,Mangaluru,Member,Male,Fashion accessories,Belt,300.0,1.0,15.0,315.0,Cash,9.9
+INV0260,2026-03-10,C,Mysuru,Member,Female,Electronic accessories,Power Bank,1200.0,10.0,600.0,12600.0,Credit card,9.3
+INV0296,2026-01-27,A,Bengaluru,Member,Male,Fashion accessories,Belt,300.0,1.0,15.0,315.0,Cash,6.5
+INV0181,2026-02-26,A,Bengaluru,Member,Male,Fashion accessories,Cap,180.0,3.0,27.0,567.0,Credit card,8.4
+INV0261,2026-03-04,B,Mangaluru,Member,Male,Food and beverages,Rice,70.0,10.0,35.0,735.0,Cash,7.3
+INV0174,2026-03-20,B,Mangaluru,Member,Male,Sports and travel,Skipping Rope,180.0,9.0,81.0,1701.0,Credit card,9.6
+INV0141,2026-01-31,A,Bengaluru,Normal,Female,Fashion accessories,Handbag,850.0,6.0,255.0,5355.0,Cash,6.3
+INV0234,2026-02-08,B,Mangaluru,,Male,Fashion accessories,Scarf,250.0,10.0,125.0,2625.0,Ewallet,7.8
+INV0056,2026-03-28,C,Mysuru,Normal,Female,Home and lifestyle,Cookware,900.0,4.0,180.0,3780.0,Cash,5.7
+INV0292,2026-03-25,C,Mysuru,Member,Female,Fashion accessories,Belt,300.0,2.0,30.0,630.0,Credit card,6.9
+INV0194,2026-01-03,C,Mysuru,Normal,Male,Electronic accessories,Keyboard,1100.0,9.0,495.0,10395.0,Cash,8.2
+INV0138,2026-03-24,A,Bengaluru,Member,Female,Sports and travel,Football,600.0,4.0,120.0,2520.0,Credit card,6.2
+INV0293,2026-03-31,C,Mysuru,Member,Female,Sports and travel,Football,600.0,1.0,30.0,630.0,Credit card,
+INV0130,2026-02-16,C,Mysuru,Member,Male,Health and beauty,Moisturizer,350.0,9.0,157.5,3307.5,Cash,6.3
+INV0039,2026-02-13,B,Mangaluru,Member,Male,Home and lifestyle,Mug,120.0,4.0,24.0,504.0,Ewallet,7.4
+INV0205,2026-01-09,C,Mysuru,Member,Male,Sports and travel,Football,600.0,3.0,90.0,1890.0,Credit card,6.9
+INV0177,2026-01-17,A,Bengaluru,Member,Male,Home and lifestyle,Lamp,650.0,7.0,227.5,4777.5,Ewallet,6.9
+INV0173,2026-02-13,A,Bengaluru,Member,Female,Food and beverages,Juice,55.0,2.0,5.5,115.5,Cash,6.2
+INV0113,2026-01-13,A,Bengaluru,Normal,Female,Electronic accessories,Keyboard,1100.0,6.0,330.0,6930.0,Ewallet,9.6
+INV0176,03/26/2026,C,Mysuru,Member,Male,Sports and travel,Water Bottle,300.0,5.0,75.0,1575.0,Cash,7.9
+INV0118,2026-02-07,A,Bengaluru,Normal,Male,Food and beverages,Biscuits,30.0,1.0,1.5,31.5,Credit card,5.7
+INV0285,2026-01-22,C,Mysuru,Normal,Female,fashion accessories ,Moisturizer,350.0,8.0,140.0,2940.0,,8.6
+INV0279,2026-01-25,B,Mangaluru,Member,Male,Home and lifestyle,Cookware,900.0,4.0,180.0,3780.0,Cash,8.5
+INV0204,2026-03-07,A,Bengaluru,,Female,Food and beverages,Juice,55.0,6.0,16.5,346.5,Cash,9.2
+INV0185,2026-01-16,B,Mangaluru,Normal,Female,Electronic accessories,USB Cable,250.0,9.0,112.5,2362.5,Cash,6.4
+INV0187,2026-02-19,B,Mangaluru,Member,Male,Electronic accessories,Earphones,900.0,4.0,180.0,3780.0,Cash,5.1
+INV0003,2026-01-26,C,Mysuru,Normal,Female,Electronic accessories,USB Cable,250.0,9.0,112.5,2362.5,Credit card,7.9
+INV0116,2026-01-05,B,Mangaluru,Member,Female,Home and lifestyle,Bedsheet,700.0,9.0,315.0,6615.0,Ewallet,8.4
+INV0294,2026-03-09,C,Mysuru,Member,Female,Home and lifestyle,Mug,120.0,2.0,12.0,252.0,Cash,9.5
+INV0186,01/29/2026,C,Mysuru,Normal,Male,Fashion accessories,Scarf,250.0,2.0,25.0,525.0,Cash,7.1
+INV0121,2026-02-06,B,Mangaluru,Member,Female,Home and lifestyle,Cookware,900.0,8.0,360.0,7560.0,Credit card,9.7
+INV0222,2026-03-03,A,Bengaluru,Normal,Female,Fashion accessories,Scarf,250.0,7.0,87.5,1837.5,cash,8.0
+INV0267,2026-03-01,A,Bengaluru,,Male,Food and beverages,Milk,45.0,5.0,11.25,236.25,Cash,6.2
+INV0128,2026-02-04,C,Mysuru,Member,Male,Food and beverages ,Mug,120.0,9.0,54.0,1134.0,Credit card,9.8
+INV0075,2026-03-14,B,Mangaluru,Member,Male,Food & Beverages,Soap,80.0,2.0,8.0,168.0,Ewallet,7.1
+INV0030,2026-03-31,B,Mangaluru,Normal,Female,Sports and travel,Water Bottle,300.0,7.0,105.0,2205.0,Cash,6.5
+INV0084,2026-02-15,B,Mangaluru,Normal,Male,Health and beauty,Soap,8500,6.0,24.0,504.0,Credit card,6.3
+INV0256,2026-03-01,C,Mysuru,Normal,Female,Fashion accessories,Handbag,850.0,2.0,85.0,1785.0,Credit card,8.4
+INV0108,2026-03-18,C,Mysuru,Member,Female,Fashion accessories,Scarf,250.0,4.0,50.0,1050.0,Credit card,8.9
+INV0168,01/03/2026,C,Mysuru,Normal,Male,Food and beverages,Rice,70.0,8.0,28.0,588.0,Ewallet,6.6
+INV0165,13/02/2026,C,Mysuru,Member,,Food and beverages,Juice,55.0,5.0,13.75,288.75,Cash,5.4
+INV0134,2026-01-18,A,Bengaluru,Normal,Male,Food and beverages,Rice,70.0,9.0,31.5,661.5,Credit card,8.4
+INV0247,2026-03-29,B,Mangaluru,Member,Female,Health and beauty,Moisturizer,350.0,2.0,35.0,735.0,Ewallet,9.9
+INV0252,2026-02-28,A,Bengaluru,Normal,Female,Food and beverages,Biscuits,30.0,3.0,4.5,15000.0,Cash,8.7
+INV0066,2026-03-10,B,Mangaluru,Member,Male,Home and lifestyle,Bedsheet,700.0,7.0,245.0,50.0,Cash,6.4
+INV0209,2026-02-06,C,Mysuru,Normal,Female,Sports and travel,Yoga Mat,750.0,10.0,375.0,7875.0,Cash,5.7
+INV0086,2026-03-18,B,Mangaluru,Normal,Female,Health and beauty,Soap,80.0,9.0,36.0,756.0,Cash,6.5
+INV0225,2026-02-01,B,Mangaluru,Member,Male,Sports and travel,Skipping Rope,180.0,7.0,63.0,1323.0,Ewallet,8.6
+INV0160,2026-02-02,A,Bengaluru,Normal,Male,Home and lifestyle,Storage Box,350.0,3.0,52.5,1102.5,,5.0
+INV0013,2026-01-12,A,Bengaluru,Member,Female,Fashion accessories,Cap,180.0,8.0,72.0,1512.0,Cash,8.1
+INV0036,2026-01-28,C,Mysuru,Normal,Female,food and beverages,Milk,45.0,9,20.25,425.25,Credit card,
+INV0029,2026-01-08,B,Mangaluru,Member,Male,Sports and travel,Yoga Mat,750.0,7.0,262.5,5512.5,E-Wallet,9.9
+INV0171,2026-03-18,A,Bengaluru,Normal,Male,Health and beauty,Shampoo,280.0,10.0,140.0,2940.0,Ewallet,7.8
+INV0143,2026-03-06,C,Mysuru,Member,Female,Electronic accessories,USB Cable,250.0,8.0,100.0,2100.0,Ewallet,8.9
+INV0207,2026-02-16,A,Bengaluru,Normal,Male,Electronic accessories,Power Bank,1200.0,9.0,540.0,11340.0,Ewallet,6.4
+INV0132,2026-02-11,B,Mangaluru,Member,Female,Food and beverages,Bread,40.0,9.0,18.0,378.0,Ewallet,9.1
+INV0178,2026-03-24,B,Mangaluru,Normal,Male,Fashion accessories,Cap,180.0,2.0,18.0,378.0,Cash,6.8
+INV0052,2026-03-12,B,Mangaluru,Member,Female,Home and lifestyle,Bedsheet,700.0,5.0,175.0,3675.0,Credit card,8.3
+INV0096,2026-01-10,C,Mysuru,Member,Female,Fashion accessories,Belt,300.0,3,45.0,945.0,Credit card,8.0
+INV0219,2026-02-13,A,Bengaluru,Member,Female,Fashion accessories,Cap,180.0,10.0,90.0,1890.0,Cash,5.2
+INV0179,2026-01-25,A,Bengaluru,Member,Female,Fashion accessories,Belt,300.0,8.0,120.0,2520.0,Cash,5.4
+INV0232,2026-01-26,B,Mangaluru,Normal,Female,Electronic accessories,Earphones,900.0,3.0,135.0,2835.0,Cash,5.2
+INV0042,2026-02-17,C,Mysuru,Member,Male,Fashion accessories,Cap,180.0,1.0,9.0,189.0,Cash,
+INV0090,01/20/2026,C,Mysuru,Normal,Female,Health and beauty,Shampoo,280.0,3.0,42.0,882.0,Cash,5.6
+INV0229,2026-02-16,B,Mangaluru,Member,Male,Health and beauty,Toothpaste,120.0,7.0,42.0,882.0,Cash,7.9
+INV0137,2026-03-11,A,Bengaluru,Normal,Female,Home and lifestyle,Cookware,900.0,6.0,270.0,5670.0,Credit card,6.4
+INV0027,2026-01-24,C,Mysuru,Normal,Male,Sports and travel,Yoga Mat,750.0,7.0,262.5,5512.5,Cash,9.4
+INV0255,2026-02-12,B,Mangaluru,Normal,Female,Fashion accessories,Scarf,250.0,5.0,62.5,1312.5,Credit card,8.3
+INV0142,2026-01-15,A,Bengaluru,Member,Male,Health and beauty,Moisturizer,350.0,9.0,157.5,3307.5,Credit card,8.9
+INV0211,2026-03-31,C,Mysuru,Member,Male,Home and lifestyle,Lamp,650.0,,97.5,2047.5,Ewallet,6.1
+INV0001,2026-02-01,C,Mysuru,Member,Female,Food and beverages,Milk,45.0,5.0,11.25,236.25,Ewallet,5.5
+INV0276,2026-02-19,B,Mangaluru,Member,Male,Electronic accessories,Keyboard,1100.0,3.0,165.0,3465.0,cash,6.7
+INV0280,2026-03-12,C,Mysuru,Normal,Male,Fashion accessories,Scarf,250.0,,50.0,1050.0,Credit card,7.3
+INV0101,2026-01-21,B,Mangaluru,Normal,Male,Home and lifestyle,Lamp,650.0,2.0,65.0,1365.0,Ewallet,7.5
+INV0193,2026-01-24,B,Mangaluru,Member,Male,Fashion accessories,Cap,,7.0,63.0,1323.0,Cash,9.8
+INV0269,2026-01-13,A,Bengaluru,Member,Male,Fashion accessories,Wallet,450.0,2.0,45.0,945.0,Ewallet,8.4
+INV0104,2026-01-27,C,Mysuru,Normal,Female,Sports and travel,Backpack,1200.0,1.0,60.0,1260.0,Credit card,7.2
+INV0172,2026-03-25,C,Mysuru,Member,Male,Food and beverages,Juice,55.0,10.0,27.5,577.5,Ewallet,7.4
+INV0099,2026-01-03,A,Bengaluru,Normal,Female,Fashion accessories,Cap,180.0,10.0,90.0,1890.0,Cash,7.4
+INV0037,2026-02-26,A,Bengaluru,Normal,Female,Home and lifestyle,Lamp,650.0,3.0,97.5,2047.5,Ewallet,9.1
+INV0062,2026-03-22,C,Mysuru,Member,Male,Home and lifestyle,Mug,120.0,8.0,48.0,1008.0,Credit card,5.4
+INV0151,2026-02-06,B,Mangaluru,Normal,Male,Health and beauty,Moisturizer,350.0,1.0,17.5,367.5,Cash,7.9
+INV0249,2026-03-10,A,Bengaluru,Member,,Food and beverages,Bread,40.0,4.0,8.0,168.0,Credit card,9.4
+INV0270,2026-02-26,A,Bengaluru,Member,Female,Fashion accessories,Handbag,850.0,7.0,297.5,6247.5,Cash,5.7
+INV0255,2026-02-12,B,Mangaluru,Normal,Female,Fashion accessories,Scarf,250.0,5.0,62.5,1312.5,Credit card,8.3
+INV0012,2026-03-10,B,Mangaluru,Normal,Male,Fashion accessories,Wallet,450.0,9.0,202.5,4252.5,Ewallet,7.0
+INV0067,2026-03-27,B,Mangaluru,Normal,Female,Food and beverages,Juice,55.0,6.0,16.5,346.5,Credit card,9.6
+INV0201,2026-01-11,C,Mysuru,Normal,Female,Home and lifestyle,Cookware,900.0,7.0,315.0,6615.0,Ewallet,6.5
+INV0275,2026-01-19,B,Mangaluru,Normal,Female,Electronic Accessories,Wallet,450.0,5.0,112.5,2362.5,Ewallet,7.1
+INV0028,2026-01-07,A,Bengaluru,Member,Female,Sports and travel,Skipping Rope,180.0,2.0,18.0,378.0,,5.8
+INV0231,2026-01-17,C,Mysuru,Member,Male,food and beverages,Soap,80.0,2.0,8.0,168.0,Credit card,9.0
+INV0005,2026-03-19,B,Mangaluru,Normal,Female,Food and beverages,Biscuits,30.0,6.0,9.0,189.0,Ewallet,7.3
+INV0123,15/02/2026,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250.0,10.0,125.0,2625.0,Cash,9.9
+INV0033,2026-02-01,A,Bengaluru,Member,Female,Sports and travel,Football,600.0,10.0,300.0,6300.0,Credit card,8.3
+INV0245,2026-02-04,B,Mangaluru,Normal,Female,Fashion accessories,Wallet,450.0,9.0,202.5,4252.5,Cash,8.1
+INV0163,2026-01-15,B,Mangaluru,Normal,Female,Health and beauty,Moisturizer,350.0,5.0,87.5,1837.5,Credit card,5.9
+INV0221,2026-02-01,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650.0,8.0,260.0,5460.0,Credit card,5.4
+INV0263,2026-01-10,B,Mangaluru,Member,Male,Food and beverages,Rice,70.0,10,35.0,735.0,Credit card,8.5
+INV0139,2026-03-12,A,Bengaluru,Member,Female,Electronic accessories,Power Bank,1200.0,2.0,120.0,2520.0,Cash,6.6
+INV0063,2026-02-10,B,Mangaluru,Member,Female,Fashion accessories,Belt,300.0,6.0,90.0,1890.0,Cash,6.2
+INV0216,2026-02-08,A,Bengaluru,Member,Female,fashion accessories ,Bread,40.0,3.0,6.0,126.0,Credit card,9.7
+INV0136,2026-01-05,B,Mangaluru,Normal,Female,Electronic accessories,Mouse,650.0,5.0,162.5,3412.5,Credit card,7.2
+INV0129,2026-03-01,B,Mangaluru,Member,Female,Health and beauty,Toothpaste,120.0,2.0,12.0,252.0,Cash,9.3
+INV0298,2026-02-14,C,Mysuru,Member,Female,Health and beauty,Shampoo,280.0,9.0,126.0,2646.0,Credit card,6.2
+INV0009,2026-03-01,C,Mysuru,Normal,Male,Health and beauty,Face Wash,220.0,3.0,33.0,693.0,Ewallet,8.4
+INV0071,2026-01-04,B,Mangaluru,Member,Female,Fashion accessories,Handbag,,1.0,42.5,892.5,Cash,8.1
+INV0272,2026-02-08,C,Mysuru,Normal,Female,Electronic accessories,Power Bank,1200.0,7.0,420.0,8820.0,Ewallet,9.7
+INV0065,2026-03-16,A,Bengaluru,Member,Male,Fashion accessories,Scarf,250.0,7.0,87.5,1837.5,Credit card,5.0
+INV0045,2026-01-21,B,Mangaluru,Member,Male,Sports and travel,Yoga Mat,750.0,5.0,187.5,3937.5,Cash,9.3
+INV0248,2026-03-25,A,Bengaluru,Member,Male,Sports and travel,Backpack,1200.0,8.0,480.0,10080.0,Credit card,6.4
+INV0157,2026-02-26,C,Mysuru,Normal,Male,Food and beverages,Milk,45.0,5.0,11.25,236.25,Ewallet,7.2
+INV0041,2026-02-24,B,Mangaluru,Member,Female,Fashion accessories,Scarf,250.0,9.0,112.5,2362.5,Cash,9.7
+INV0124,2026-03-14,C,Mysuru,Member,Male,Sports and travel,Water Bottle,300.0,1.0,15.0,315.0,Credit card,8.9
+INV0283,2026-02-03,A,Bengaluru,Normal,Male,Health and beauty,Face Wash,220.0,1.0,11.0,231.0,Cash,6.0
+INV0217,2026-01-11,A,Bengaluru,Normal,Female,Home and lifestyle,Mug,120.0,5.0,30.0,630.0,Ewallet,9.8
+INV0154,2026-01-01,C,Mysuru,Member,Female,Home and lifestyle,Lamp,650.0,6.0,195.0,4095.0,Ewallet,8.3
+INV0024,2026-03-15,A,Bengaluru,Normal,Female,Electronic accessories,Power Bank,1200.0,10.0,600.0,12600.0,Credit card,9.0
+INV0268,2026-01-15,B,Mangaluru,Member,Male,Fashion accessories,Belt,300.0,4.0,60.0,1260.0,CASH,8.8
+INV0111,2026-01-25,C,Mysuru,Member,Male,Sports and travel,Backpack,1200.0,6.0,360.0,7560.0,Cash,9.3
+INV0082,2026-03-24,B,Mangaluru,Normal,Male,Electronic accessories,Power Bank,1200.0,8.0,480.0,10080.0,Cash,5.5
+INV0237,2026-02-18,B,Mangaluru,Member,Female,Fashion accessories,Cap,180.0,10.0,90.0,1890.0,Cash,7.9
+INV0208,2026-03-08,A,Bengaluru,Normal,Female,Food and beverages,Rice,70.0,8.0,28.0,588.0,Credit card,8.9
+INV0213,2026-01-09,C,Mysuru,Normal,Male,Fashion accessories,Cap,180.0,2.0,18.0,378.0,,8.6
+INV0040,2026-01-06,A,Bengaluru,Member,Male,Food and beverages,Juice,55.0,5.0,13.75,288.75,Cash,8.2
+INV0288,2026-03-03,B,Mangaluru,Normal,Female,Food and beverages,Bread,40.0,10.0,20.0,420.0,Cash,7.7
+INV0299,2026-03-18,A,Bengaluru,Normal,Male,Home and lifestyle,Mug,,10.0,60.0,1260.0,Cash,8.2
+INV0266,2026-01-16,C,Mysuru,Member,Male,Electronic accessories,Power Bank,1200.0,6.0,360.0,7560.0,Ewallet,
+INV0200,2026-02-13,B,Mangaluru,Member,Male,Sports and travel,Backpack,1200.0,7.0,420.0,8820.0,,7.5
+INV0015,2026-02-04,C,Mysuru,Normal,Female,Food and beverages,Milk,45.0,9.0,20.25,425.25,Credit card,7.2
+INV0048,2026-02-03,C,Mysuru,Member,Male,Home and lifestyle,Cookware,900.0,2.0,90.0,1890.0,Cash,5.5
+INV0095,2026-02-03,C,Mysuru,Member,Male,Sports and travel,Football,600.0,4.0,120.0,2520.0,Cash,7.7
+INV0282,2026-02-17,C,Mysuru,Normal,Male,Sports and travel,Water Bottle,300.0,4.0,60.0,1260.0,Cash,7.8
+INV0228,2026-03-10,C,Mysuru,Member,Female,Health and beauty,Moisturizer,350.0,5.0,87.5,1837.5,Credit card,5.7
+INV0281,2026-02-16,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650.0,5.0,162.5,3412.5,Cash,9.0
+INV0202,02/09/2026,A,Bengaluru,Normal,Male,Food and beverages,Biscuits,30.0,5.0,7.5,157.5,Cash,8.4
+INV0162,2026-02-28,C,Mysuru,Member,Male,Food and beverages,Juice,55.0,1.0,2.75,57.75,Ewallet,7.1
+INV0044,2026-01-21,B,Mangaluru,Member,Male,Electronic accessories,Power Bank,1200.0,4.0,240.0,5040.0,Cash,5.9
+INV0218,2026-03-10,B,Mangaluru,Member,Female,Fashion accessories,Belt,300.0,10.0,150.0,3150.0,Ewallet,9.7
+INV0191,2026-02-28,A,Bengaluru,Member,Female,Fashion accessories,Scarf,250.0,10.0,125.0,2625.0,Credit card,8.0
+INV0106,2026-01-15,C,Mysuru,Normal,Female,Sports and travel,Football,600.0,4.0,120.0,2520.0,Ewallet,9.2
+INV0054,2026-03-16,B,Mangaluru,Normal,Male,Home and lifestyle,Storage Box,350.00,7.0,122.5,2572.5,Credit card,7.2
+INV0002,2026-02-24,C,Mysuru,Member,Female,Electronic accessories,USB Cable,250.0,10.0,125.0,2625.0,Cash,6.1
+INV0050,2026-03-08,A,Bengaluru,Member,Male,Health and beauty,Moisturizer,350.0,1.0,17.5,367.5,Credit card,5.3
+INV0081,2026-03-08,C,Mysuru,Member,Female,Home and lifestyle,Mug,120.0,1.0,6.0,126.0,Cash,8.6
+INV0206,2026-03-28,C,Mysuru,Normal,Male,Food and beverages,Bread,40.0,3.0,6.0,126.0,Credit card,7.2
+INV0035,2026-02-10,C,Mysuru,Member,Female,Health and beauty,Toothpaste,120.0,8.0,48.0,1008.0,Credit card,8.1
+INV0264,2026-01-05,C,Mysuru,Normal,Male,Food and beverages,Milk,45.0,8.0,18.0,378.0,Cash,8.8
+INV0092,2026-03-21,C,Mysuru,Member,Female,Sports and travel,Water Bottle,300.0,10.0,150.0,3150.0,Cash,8.1
+INV0053,2026-03-14,B,Mangaluru,Normal,Male,Health and beauty,Face Wash,220.0,10.0,110.0,2310.0,credit card ,9.2
+INV0265,2026-02-18,C,Mysuru,Normal,Male,Food and beverages ,Moisturizer,350.0,6.0,105.0,2205.0,Credit card,5.4
+INV0242,2026-01-27,B,Mangaluru,Normal,Male,Fashion accessories,Belt,300.00,5.0,75.0,1575.0,Credit card,6.7
+INV0014,2026-02-19,C,Mysuru,Normal,Male,Sports and travel,Skipping Rope,180.0,2.0,18.0,378.0,Ewallet,6.3
+INV0089,2026-03-03,B,Mangaluru,Member,Female,Fashion accessories,Handbag,850.0,5.0,212.5,999.0,Credit card,7.5
+INV0167,2026-01-19,C,Mysuru,Normal,Female,Fashion accessories,Wallet,450.0,2.0,45.0,945.0,Cash,8.0
+INV0058,2026-02-21,C,Mysuru,Member,Female,Health and beauty,Moisturizer,350.0,8,140.0,2940.0,Ewallet,8.4
+INV0135,2026-03-17,C,Mysuru,Member,Male,Health and beauty,Soap,80.0,7.0,28.0,588.0,Ewallet,5.5
+INV0295,2026-01-06,C,Mysuru,Member,Male,Electronic accessories,Mouse,650.0,5.0,162.5,3412.5,Ewallet,7.8
+INV0244,2026-01-11,A,Bengaluru,Normal,Male,Home and lifestyle,Cookware,,5.0,225.0,4725.0,Ewallet,6.3
+INV0055,26/03/2026,A,Bengaluru,Member,Male,Electronic accessories,Mouse,650.0,3.0,97.5,2047.5,Ewallet,8.3
+INV0051,2026-03-26,C,Mysuru,Member,Male,Home and lifestyle,Mug,120.0,6.0,36.0,756.0,Ewallet,6.5
+INV0175,2026-01-07,B,Mangaluru,Normal,Female,Sports and travel,Water Bottle,300.0,10.0,150.0,3150.0,Credit card,5.5
+INV0190,2026-02-24,A,Bengaluru,Member,Male,Electronic accessories,Keyboard,1100.0,9.0,495.0,10395.0,Cash,6.5
+INV0281,2026-02-16,C,Mysuru,Normal,Male,Home and lifestyle,Lamp,650.0,5.0,162.5,3412.5,Cash,9.0
+INV0188,2026-01-18,A,Bengaluru,Member,Male,Health and beauty,Toothpaste,120.0,3.0,18.0,378.0,Credit card,8.5
+INV0170,2026-02-27,C,Mysuru,Member,Female,Food and beverages,Biscuits,30.0,8.0,12.0,252.0,Credit card,9.2
+INV0059,2026-03-31,A,Bengaluru,Normal,Female,Sports and travel,Yoga Mat,750.0,3.0,112.5,2362.5,Ewallet,6.2
+INV0049,2026-03-19,B,Mangaluru,Member,Male,Home and lifestyle,Lamp,650.0,7.0,227.5,4777.5,Ewallet,6.0
+INV0236,2026-03-02,C,Mysuru,Normal,Female,Health and beauty,Shampoo,280.0,10,140.0,2940.0,Ewallet,5.3
+INV0253,2026-03-20,B,Mangaluru,Normal,Male,Electronic accessories,Power Bank,1200.0,3.0,180.0,3780.0,Ewallet,6.6
+INV0022,2026-03-17,A,Bengaluru,Member,Female,Electronic accessories,Keyboard,1100.0,4.0,220.0,4620.0,Cash,8.5
+INV0161,2026-02-18,C,Mysuru,Member,Male,Sports and travel,Yoga Mat,750.0,3.0,112.5,2362.5,Cash,7.0
+INV0277,2026-03-10,A,Bengaluru,Member,Female,Sports and travel,Water Bottle,300.00,2.0,30.0,630.0,Credit card,6.9
+INV0192,2026-01-31,A,Bengaluru,Member,Male,Health and beauty,Soap,80.0,10,40.0,840.0,Credit card,5.0
+INV0258,2026-02-23,B,Mangaluru,Normal,Female,Health and beauty,Soap,80.0,6.0,24.0,504.0,Cash,8.4
+INV0150,2026-01-17,A,Bengaluru,Member,Male,Sports and travel,Football,600.0,6.0,180.0,3780.0,Ewallet,5.6
+INV0131,2026-03-16,A,Bengaluru,Normal,Male,Sports and travel,Water Bottle,300.0,5.0,75.0,1575.0,Cash,8.4
+INV0152,2026-01-14,A,Bengaluru,Normal,Male,Fashion accessories,Scarf,250.0,4.0,50.0,1050.0,Cash,
+INV0100,2026-03-16,C,Mysuru,Normal,Male,Sports and travel,Water Bottle,300.0,3.0,45.0,945.0,Cash,7.4
+INV0088,2026-01-14,C,Mysuru,Member,Male,HOME AND LIFESTYLE,Storage Box,350.0,,140.0,2940.0,Credit card,7.4
+INV0215,17-01-2026,B,Mangaluru,Member,Female,Health and beauty,Soap,80.00,6.0,24.0,504.0,Credit card,7.5
+INV0122,2026-02-28,C,Mysuru,Normal,Female,Home and lifestyle,Bedsheet,700.0,5.0,175.0,3675.0,Credit card,9.3
+INV0205,2026-01-09,C,Mysuru,Member,Male,Sports and travel,Football,600.0,3.0,90.0,1890.0,Credit card,6.9
+INV0021,2026-02-27,C,Mysuru,Member,Female,Home and lifestyle,Bedsheet,700.0,9.0,315.0,6615.0,Cash,5.3
+INV0189,2026-03-20,A,Bengaluru,Member,Female,Health and beauty,Moisturizer,350.0,8.0,140.0,2940.0,Cash,6.3
+INV0072,2026-03-14,A,Bengaluru,Member,,Fashion accessories,Scarf,250.0,2.0,25.0,525.0,Ewallet,6.3
+INV0107,2026-02-04,B,Mangaluru,Normal,Male,Health and beauty,Toothpaste,120.0,9.0,54.0,1134.0,Credit card,6.2
+INV0271,2026-03-15,B,Mangaluru,Normal,Female,Fashion accessories,Cap,180.0,6.0,54.0,1134.0,Credit card,9.4
+INV0103,2026-03-01,B,Mangaluru,Normal,Female,Electronic accessories,USB Cable,250.0,9.0,112.5,2362.5,Cash,7.6
